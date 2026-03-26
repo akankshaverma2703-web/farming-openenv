@@ -1,0 +1,11 @@
+name: FarmingIrrigationEnv
+version: 1.0
+
+actions:
+  - no_irrigation
+  - irrigate
+
+tasks:
+  - easy
+  - medium
+  - hard
